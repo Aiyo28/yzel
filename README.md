@@ -120,7 +120,7 @@ yzel config list
 
 Чтобы скрыть и запретить все инструменты записи, задайте `YZEL_READ_ONLY=1` / To hide and refuse every write tool, set `YZEL_READ_ONLY=1`.
 
-Каждая запись возвращает `outcome`: `applied`, `rejected`, `not_sent`, `may_have_applied`, `duplicate_refused` или `refused`. Повтор того же create после неясного ответа отклоняется 10 минут, чтобы документ не создался дважды. / Every write returns an `outcome`. An identical create after an unclear result is refused for 10 minutes, so a document is not created twice. См. / See [`docs/specs/write-safety.md`](docs/specs/write-safety.md).
+Каждая запись возвращает `outcome`: `applied`, `rejected`, `not_sent`, `may_have_applied`, `duplicate_refused` или `refused`. Повтор того же create после неясного ответа отклоняется 10 минут, чтобы документ не создался дважды. / Every write returns an `outcome`. An identical create after an unclear result is refused for 10 minutes, so a document is not created twice. См. / See [`~/Documents/Developer/knowledge-os/Specs/yzel/write-safety.md`](~/Documents/Developer/knowledge-os/Specs/yzel/write-safety.md).
 
 ### 2. Подключите к Claude Desktop / Wire into Claude Desktop
 
